@@ -1,0 +1,22 @@
+{
+  "equation": "fdg_reaction_diffusion_mixed1d_eq",
+  "seed": 5555,
+  "method": "gradnorm",
+  "adam_budget": 2000,
+  "lbfgs_budget": 1000,
+  "global_l2": 0.00036326581253115823,
+  "time_avg_l2": 0.0003115362370770949,
+  "train_l2": 0.0004366371779885087,
+  "training_time": 523.5520372390747,
+  "final_pde_loss": 6.301337595956847e-06,
+  "final_ic_loss": 1.719986687301419e-07,
+  "final_bc_loss": 6.201746638962831e-08,
+  "lbfgs_closure_calls": 1018,
+  "lbfgs_error": null,
+  "final_weights": {
+    "pde": 0.7882364108631247,
+    "ic": 0.9548787894919835,
+    "bc": 1.2568847996448915,
+    "anchor": 0.0
+  }
+}

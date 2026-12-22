@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "E:\workpackage\PINN\FDG-PINN\FDG_CODE\loss_weighting_ablation\run_comparison.py", line 108, in <module>
+    summarize(directory)
+^^^^^^
+  File "E:\workpackage\PINN\FDG-PINN\FDG_CODE\loss_weighting_ablation\run_comparison.py", line 100, in main
+    print(f"Starting {case} seed={seed} {method}", flush=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Anaconda\envs\PINN\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['F:\\Anaconda\\envs\\PINN\\python.exe', '-u', 'E:\\workpackage\\PINN\\FDG-PINN\\FDG_CODE\\loss_weighting_ablation\\run_comparison.py', '--equation', 'fdg_helmholtz2d_mixedfreq_eq', '--seed', '2222', '--method', 'aw', '--child-output', 'E:\\workpackage\\PINN\\FDG-PINN\\FDG_CODE\\loss_weighting_ablation\\results\\fdg_helmholtz2d_mixedfreq_eq\\seed2222\\aw.json']' returned non-zero exit status 1.

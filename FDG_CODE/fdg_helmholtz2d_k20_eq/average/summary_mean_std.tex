@@ -1,0 +1,11 @@
+\begin{tabular}{lccccccc}
+\toprule
+Method & Time(s) & Final PDE & Final IC & Final BC & $L_2$(training) & Global $L_2$ & Discrete $L_2$ \\
+\midrule
+PINN & $120.81\pm51.30$ & $2.453\times10^{-1}\pm4.038\times10^{-3}$ & $0\pm0$ & $2.819\times10^{-1}\pm8.759\times10^{-3}$ & $1.009\times10^{0}\pm8.078\times10^{-3}$ & $1.010\times10^{0}\pm7.903\times10^{-3}$ & $1.010\times10^{0}\pm7.903\times10^{-3}$ \\
+phi-NN & $584.71\pm205.05$ & $1.970\times10^{-1}\pm1.101\times10^{-1}$ & $0\pm0$ & $2.272\times10^{-1}\pm1.270\times10^{-1}$ & $9.412\times10^{-1}\pm1.448\times10^{-1}$ & $9.527\times10^{-1}\pm1.201\times10^{-1}$ & $9.527\times10^{-1}\pm1.201\times10^{-1}$ \\
+DG-PINN & $740.07\pm325.85$ & $1.948\times10^{-1}\pm1.089\times10^{-1}$ & $0\pm0$ & $2.253\times10^{-1}\pm1.259\times10^{-1}$ & $9.648\times10^{-1}\pm8.359\times10^{-2}$ & $9.789\times10^{-1}\pm5.371\times10^{-2}$ & $9.789\times10^{-1}\pm5.371\times10^{-2}$ \\
+FF-PINN & $148.14\pm25.55$ & $1.433\times10^{-5}\pm2.626\times10^{-5}$ & $0\pm0$ & $5.483\times10^{-7}\pm8.993\times10^{-7}$ & $1.118\times10^{-2}\pm1.125\times10^{-2}$ & $1.209\times10^{-2}\pm1.209\times10^{-2}$ & $1.209\times10^{-2}\pm1.209\times10^{-2}$ \\
+FDG-PINN & $521.94\pm104.03$ & $1.461\times10^{-5}\pm7.882\times10^{-6}$ & $0\pm0$ & $6.098\times10^{-7}\pm3.261\times10^{-7}$ & $1.231\times10^{-2}\pm5.251\times10^{-3}$ & $1.333\times10^{-2}\pm5.664\times10^{-3}$ & $1.333\times10^{-2}\pm5.664\times10^{-3}$ \\
+\bottomrule
+\end{tabular}

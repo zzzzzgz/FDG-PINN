@@ -1,0 +1,28 @@
+Using device: cuda
+GPU: NVIDIA GeForce RTX 4070 Ti SUPER
+Torch dtype: torch.float64
+Deterministic algorithms: enabled
+------------------------------------------------------------------------------------------
+Lossplot run params | equation=fdg_burgers_front1d_focused_eq, model_kind=fourier_double_gate, weight_mode=aw, N_f=10000, N_ic=2000, N_bc=2000, steps_adam=2000, steps_lbfgs=1000, fourier_freqs=(1, 4, 8, 16), seed=5555, dtype=torch.float64, use_anchor=False
+------------------------------------------------------------------------------------------
+==========================================================================================
+Running: EQ=fdg_burgers_front1d_focused_eq, MODEL=fourier_double_gate, WEIGHT=aw, SAMPLE=LHS
+Counts: N_f=10000, N_ic=2000, N_bc=2000
+Active terms: ['pde', 'ic', 'bc']
+Stage 1: Adam (theta / q alternating)
+==========================================================================================
+F:\Anaconda\envs\PINN\Lib\site-packages\torch\autograd\graph.py:825: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\cb\pytorch_1000000000000\work\aten\src\ATen\cuda\CublasHandlePool.cpp:135.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[Adam     1/2000] loss=4.905e-01 | pde=4.658e-01, ic=5.153e-01, bc=3.342e-04 | w=(1.00,1.00,1.00)
+[Adam  1000/2000] loss=-2.830e-01 | pde=2.686e-02, ic=1.649e-02, bc=3.377e-05 | w=(1.22,1.24,1.22)
+[Adam  2000/2000] loss=-6.088e-01 | pde=7.365e-03, ic=1.435e-03, bc=2.683e-05 | w=(1.50,1.53,1.49)
+==========================================================================================
+Stage 2: L-BFGS (theta only; q frozen, improved_aw1 compensation frozen)
+==========================================================================================
+[Final] loss=-6.152e-01 | pde=1.874e-04, ic=1.157e-05, bc=1.866e-06 | w=(1.50,1.53,1.49)
+Training time (s): 430.42
+Training-sample supervised relative L2-error = 9.553e-02
+Training-sample supervised MSE = 4.021e-03
+Time-averaged relative discrete L2-error = 5.759e-02
+Global spatio-temporal relative L2-error = 5.686e-02
+Global spatio-temporal MSE = 1.205e-03

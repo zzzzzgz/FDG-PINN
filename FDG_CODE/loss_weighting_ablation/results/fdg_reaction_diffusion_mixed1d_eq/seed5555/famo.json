@@ -1,0 +1,22 @@
+{
+  "equation": "fdg_reaction_diffusion_mixed1d_eq",
+  "seed": 5555,
+  "method": "famo",
+  "adam_budget": 2000,
+  "lbfgs_budget": 1000,
+  "global_l2": 0.9957775232977203,
+  "time_avg_l2": 0.9963226021922397,
+  "train_l2": 0.9953717453570969,
+  "training_time": 342.73837089538574,
+  "final_pde_loss": 0.07838125084760847,
+  "final_ic_loss": 0.49768411567513215,
+  "final_bc_loss": 5.790837352312286e-08,
+  "lbfgs_closure_calls": 1,
+  "lbfgs_error": null,
+  "final_weights": {
+    "pde": 1.8103806872425189e-06,
+    "ic": 2.6223943989652066e-07,
+    "bc": 0.9999979273798729,
+    "anchor": 0.0
+  }
+}

@@ -1,0 +1,2 @@
+equation,method,model_kind,weight_mode,n,training_time_mean,training_time_std,final_pde_loss_mean,final_pde_loss_std,final_ic_loss_mean,final_ic_loss_std,final_bc_loss_mean,final_bc_loss_std,train_l2_mean,train_l2_std,global_l2_mean,global_l2_std,discrete_l2_mean,discrete_l2_std
+fdg_helmholtz2d_k20_eq,PINN,base,fixed,5,135.99258074760436,9.44241171403809,0.24814664678644888,0.0016200920393903671,0.0,0.0,0.28846664692503066,0.004777185423998415,1.015090186564953,0.009765819528073746,1.0150035729110265,0.010246801593001474,1.0150035729110265,0.010246801593001474

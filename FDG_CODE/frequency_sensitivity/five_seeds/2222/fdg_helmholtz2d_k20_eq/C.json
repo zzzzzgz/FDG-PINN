@@ -1,0 +1,14 @@
+{
+  "equation": "fdg_helmholtz2d_k20_eq",
+  "group": "C",
+  "seed": 2222,
+  "frequencies": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "global_l2": 0.0023046870722040103,
+  "discrete_l2": 0.0023046870722040103,
+  "seconds": 621.5456411838531
+}

@@ -1,0 +1,14 @@
+{
+  "equation": "fdg_burgers_mixed1d_eq",
+  "group": "D",
+  "seed": 2222,
+  "frequencies": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "global_l2": 0.00045422659597006503,
+  "discrete_l2": 0.0004516895244844834,
+  "seconds": 441.5192160606384
+}

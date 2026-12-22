@@ -1,0 +1,8 @@
+Benchmark,Adam step 1,Adam step 1000,Adam step 2000,Rollbacks
+High-frequency transport,0,1,4,0
+Mixed-frequency Burgers,0,2,3,1
+Helmholtz (k = 10),5,0,0,5
+Helmholtz (k = 20),3,0,2,4
+Mixed-frequency Helmholtz,0,3,2,4
+Reaction-diffusion,0,1,4,1
+Total,8,7,15,15

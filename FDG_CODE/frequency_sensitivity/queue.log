@@ -1,0 +1,30 @@
+Starting fdg_transport1d_eq A
+1 {'equation': 'fdg_transport1d_eq', 'group': 'A', 'seed': 1111, 'frequencies': [0.5, 1, 2, 4], 'global_l2': 0.002538479999915851, 'discrete_l2': 0.0023962552034713846, 'seconds': 302.59324383735657}
+Starting fdg_transport1d_eq B
+2 {'equation': 'fdg_transport1d_eq', 'group': 'B', 'seed': 1111, 'frequencies': [1, 2, 4, 8], 'global_l2': 0.0026339372465383993, 'discrete_l2': 0.0025746460317482055, 'seconds': 312.2521595954895}
+Starting fdg_transport1d_eq C
+3 {'equation': 'fdg_transport1d_eq', 'group': 'C', 'seed': 1111, 'frequencies': [2, 4, 8, 16], 'global_l2': 0.001850611714945013, 'discrete_l2': 0.0018012088844308373, 'seconds': 316.97284960746765}
+Starting fdg_transport1d_eq D
+4 {'equation': 'fdg_transport1d_eq', 'group': 'D', 'seed': 1111, 'frequencies': [1, 3, 5, 7], 'global_l2': 0.007300962138880784, 'discrete_l2': 0.007223473909569009, 'seconds': 302.5370247364044}
+Starting fdg_transport1d_eq E
+5 {'equation': 'fdg_transport1d_eq', 'group': 'E', 'seed': 1111, 'frequencies': [1, 4, 8, 16], 'global_l2': 0.006733077149310558, 'discrete_l2': 0.0066573527905949585, 'seconds': 311.20120549201965}
+Starting fdg_helmholtz2d_mixedfreq_eq A
+6 {'equation': 'fdg_helmholtz2d_mixedfreq_eq', 'group': 'A', 'seed': 1111, 'frequencies': [0.5, 1, 2, 4], 'global_l2': 0.01375318616926994, 'discrete_l2': 0.01375318616926994, 'seconds': 732.1839847564697}
+Starting fdg_helmholtz2d_mixedfreq_eq B
+7 {'equation': 'fdg_helmholtz2d_mixedfreq_eq', 'group': 'B', 'seed': 1111, 'frequencies': [1, 2, 4, 8], 'global_l2': 0.01856362833032034, 'discrete_l2': 0.01856362833032034, 'seconds': 638.381103515625}
+Starting fdg_helmholtz2d_mixedfreq_eq C
+8 {'equation': 'fdg_helmholtz2d_mixedfreq_eq', 'group': 'C', 'seed': 1111, 'frequencies': [2, 4, 8, 16], 'global_l2': 0.10650433249532146, 'discrete_l2': 0.10650433249532146, 'seconds': 736.340350151062}
+Starting fdg_helmholtz2d_mixedfreq_eq D
+9 {'equation': 'fdg_helmholtz2d_mixedfreq_eq', 'group': 'D', 'seed': 1111, 'frequencies': [1, 3, 5, 7], 'global_l2': 0.02169462302108882, 'discrete_l2': 0.02169462302108882, 'seconds': 666.852911233902}
+Starting fdg_helmholtz2d_mixedfreq_eq E
+10 {'equation': 'fdg_helmholtz2d_mixedfreq_eq', 'group': 'E', 'seed': 1111, 'frequencies': [1, 4, 8, 16], 'global_l2': 0.03777002456134457, 'discrete_l2': 0.03777002456134457, 'seconds': 738.371001958847}
+Starting fdg_burgers_front1d_focused_eq A
+11 {'equation': 'fdg_burgers_front1d_focused_eq', 'group': 'A', 'seed': 1111, 'frequencies': [0.5, 1, 2, 4], 'global_l2': 0.0021903305384998384, 'discrete_l2': 0.002285608131481394, 'seconds': 531.5857493877411}
+Starting fdg_burgers_front1d_focused_eq B
+12 {'equation': 'fdg_burgers_front1d_focused_eq', 'group': 'B', 'seed': 1111, 'frequencies': [1, 2, 4, 8], 'global_l2': 0.0022462796518024747, 'discrete_l2': 0.002219557933438094, 'seconds': 540.6986997127533}
+Starting fdg_burgers_front1d_focused_eq C
+13 {'equation': 'fdg_burgers_front1d_focused_eq', 'group': 'C', 'seed': 1111, 'frequencies': [2, 4, 8, 16], 'global_l2': 0.1087098110734696, 'discrete_l2': 0.10817764320127261, 'seconds': 540.3694412708282}
+Starting fdg_burgers_front1d_focused_eq D
+14 {'equation': 'fdg_burgers_front1d_focused_eq', 'group': 'D', 'seed': 1111, 'frequencies': [1, 3, 5, 7], 'global_l2': 0.011105690398040768, 'discrete_l2': 0.010930381189941711, 'seconds': 556.5718958377838}
+Starting fdg_burgers_front1d_focused_eq E
+15 {'equation': 'fdg_burgers_front1d_focused_eq', 'group': 'E', 'seed': 1111, 'frequencies': [1, 4, 8, 16], 'global_l2': 0.021447605117712494, 'discrete_l2': 0.02216100921286144, 'seconds': 546.4486575126648}

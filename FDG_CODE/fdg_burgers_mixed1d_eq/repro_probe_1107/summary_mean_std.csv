@@ -1,0 +1,2 @@
+equation,method,model_kind,weight_mode,n,training_time_mean,training_time_std,final_pde_loss_mean,final_pde_loss_std,final_ic_loss_mean,final_ic_loss_std,final_bc_loss_mean,final_bc_loss_std,train_l2_mean,train_l2_std,global_l2_mean,global_l2_std,discrete_l2_mean,discrete_l2_std
+fdg_burgers_mixed1d_eq,PINN,base,fixed,1,90.19707942008972,0.0,0.0009693858151999922,0.0,0.0006615241137440714,0.0,0.0001038562116966375,0.0,0.040907090236563096,0.0,0.04191769151274391,0.0,0.044229568670653176,0.0

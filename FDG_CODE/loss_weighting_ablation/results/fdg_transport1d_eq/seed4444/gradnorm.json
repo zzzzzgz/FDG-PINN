@@ -1,0 +1,22 @@
+{
+  "equation": "fdg_transport1d_eq",
+  "seed": 4444,
+  "method": "gradnorm",
+  "adam_budget": 2000,
+  "lbfgs_budget": 1000,
+  "global_l2": 0.002544480113804878,
+  "time_avg_l2": 0.002473510446219411,
+  "train_l2": 0.0022983681665870344,
+  "training_time": 244.17978715896606,
+  "final_pde_loss": 0.00027941893730362477,
+  "final_ic_loss": 1.7045178171204067e-06,
+  "final_bc_loss": 2.869752123418676e-06,
+  "lbfgs_closure_calls": 1007,
+  "lbfgs_error": null,
+  "final_weights": {
+    "pde": 0.5501845420436137,
+    "ic": 1.3357803361081384,
+    "bc": 1.1140351218482476,
+    "anchor": 0.0
+  }
+}

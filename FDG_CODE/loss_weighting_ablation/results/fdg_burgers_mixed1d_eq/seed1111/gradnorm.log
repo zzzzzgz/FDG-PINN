@@ -1,0 +1,28 @@
+Using device: cuda
+GPU: NVIDIA GeForce RTX 4070 Ti SUPER
+Torch dtype: torch.float64
+Deterministic algorithms: enabled
+------------------------------------------------------------------------------------------
+Lossplot run params | equation=fdg_burgers_mixed1d_eq, model_kind=fourier_double_gate, weight_mode=gradnorm, N_f=10000, N_ic=2000, N_bc=2000, steps_adam=2000, steps_lbfgs=1000, fourier_freqs=(1.0, 2.0, 4.0, 8.0), seed=1111, dtype=torch.float64, use_anchor=False
+------------------------------------------------------------------------------------------
+==========================================================================================
+Running: EQ=fdg_burgers_mixed1d_eq, MODEL=fourier_double_gate, WEIGHT=gradnorm, SAMPLE=LHS
+Counts: N_f=10000, N_ic=2000, N_bc=2000
+Active terms: ['pde', 'ic', 'bc']
+Stage 1: Adam (theta only)
+==========================================================================================
+F:\Anaconda\envs\PINN\Lib\site-packages\torch\autograd\graph.py:825: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\cb\pytorch_1000000000000\work\aten\src\ATen\cuda\CublasHandlePool.cpp:135.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[Adam     1/2000] loss=1.566e+00 | pde=1.065e+00, ic=4.997e-01, bc=1.087e-03 | w=(1.00,1.00,1.00)
+[Adam  1000/2000] loss=1.410e-03 | pde=1.556e-03, ic=5.400e-05, bc=3.376e-06 | w=(0.87,0.89,1.24)
+[Adam  2000/2000] loss=9.934e-05 | pde=1.130e-04, ic=1.175e-05, bc=6.951e-07 | w=(0.79,0.81,1.41)
+==========================================================================================
+Stage 2: L-BFGS (theta only; q frozen, improved_aw1 compensation frozen)
+==========================================================================================
+[Final] loss=4.645e-06 | pde=5.558e-06, ic=2.294e-07, bc=6.328e-08 | w=(0.79,0.81,1.41)
+Training time (s): 2521.15
+Training-sample supervised relative L2-error = 6.742e-04
+Training-sample supervised MSE = 1.038e-07
+Time-averaged relative discrete L2-error = 7.531e-04
+Global spatio-temporal relative L2-error = 6.752e-04
+Global spatio-temporal MSE = 1.028e-07

@@ -1,0 +1,14 @@
+{
+  "equation": "fdg_transport1d_eq",
+  "group": "E",
+  "seed": 5555,
+  "frequencies": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "global_l2": 0.007636438061547635,
+  "discrete_l2": 0.007240220776922593,
+  "seconds": 228.03958010673523
+}

@@ -1,0 +1,22 @@
+{
+  "equation": "fdg_helmholtz2d_k10_eq",
+  "seed": 4444,
+  "method": "famo",
+  "adam_budget": 2000,
+  "lbfgs_budget": 1000,
+  "global_l2": 0.024703133060930527,
+  "time_avg_l2": 0.024703133060930527,
+  "train_l2": 0.02241878054540892,
+  "training_time": 1275.3886260986328,
+  "final_pde_loss": 5.309993392636145e-06,
+  "final_ic_loss": 0.0,
+  "final_bc_loss": 1.5799663441030364e-07,
+  "lbfgs_closure_calls": 1009,
+  "lbfgs_error": null,
+  "final_weights": {
+    "pde": 0.4116545002143312,
+    "ic": 0.0,
+    "bc": 0.5883454997856687,
+    "anchor": 0.0
+  }
+}

@@ -1,0 +1,2 @@
+equation,method,model_kind,weight_mode,n,training_time_mean,training_time_std,final_pde_loss_mean,final_pde_loss_std,final_ic_loss_mean,final_ic_loss_std,final_bc_loss_mean,final_bc_loss_std,train_l2_mean,train_l2_std,global_l2_mean,global_l2_std,discrete_l2_mean,discrete_l2_std
+fdg_helmholtz2d_mixedfreq_eq,PINN,base,fixed,5,117.73295278549195,7.217055572711344,0.23681153693131832,0.0011257216756469885,0.0,0.0,0.0001212280718924944,7.133909015244523e-05,0.23269980717665728,0.03444580762526325,0.2518375690751815,0.03746722378287985,0.2518375690751815,0.03746722378287985

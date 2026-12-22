@@ -1,0 +1,2 @@
+equation,seed,method,model_kind,weight_mode,training_time,final_pde_loss,final_ic_loss,final_bc_loss,train_l2,global_l2,discrete_l2
+fdg_burgers_mixed1d_eq,1111,PINN,base,fixed,90.19707942008972,0.0009693858151999922,0.0006615241137440714,0.0001038562116966375,0.040907090236563096,0.04191769151274391,0.044229568670653176

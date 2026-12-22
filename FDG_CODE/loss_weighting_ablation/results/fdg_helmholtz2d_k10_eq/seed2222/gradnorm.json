@@ -1,0 +1,22 @@
+{
+  "equation": "fdg_helmholtz2d_k10_eq",
+  "seed": 2222,
+  "method": "gradnorm",
+  "adam_budget": 2000,
+  "lbfgs_budget": 1000,
+  "global_l2": 0.007136179342184164,
+  "time_avg_l2": 0.007136179342184164,
+  "train_l2": 0.006577708740223042,
+  "training_time": 489.8658359050751,
+  "final_pde_loss": 1.6632071591075233e-06,
+  "final_ic_loss": 0.0,
+  "final_bc_loss": 1.198250067660401e-07,
+  "lbfgs_closure_calls": 604,
+  "lbfgs_error": null,
+  "final_weights": {
+    "pde": 1.0716261852891384,
+    "ic": 0.0,
+    "bc": 0.9283738147108616,
+    "anchor": 0.0
+  }
+}

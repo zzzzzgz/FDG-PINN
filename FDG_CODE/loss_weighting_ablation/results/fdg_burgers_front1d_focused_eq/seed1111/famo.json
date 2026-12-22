@@ -1,0 +1,22 @@
+{
+  "equation": "fdg_burgers_front1d_focused_eq",
+  "seed": 1111,
+  "method": "famo",
+  "adam_budget": 2000,
+  "lbfgs_budget": 1000,
+  "global_l2": 0.99918555633757,
+  "time_avg_l2": 0.9992529448407756,
+  "train_l2": 1.0000250645375082,
+  "training_time": 329.9665458202362,
+  "final_pde_loss": 0.00038644182278101135,
+  "final_ic_loss": 0.49862722413900246,
+  "final_bc_loss": 3.6904527352593005e-08,
+  "lbfgs_closure_calls": 1,
+  "lbfgs_error": null,
+  "final_weights": {
+    "pde": 0.00015393752914703222,
+    "ic": 3.277913127112533e-07,
+    "bc": 0.9998457346795403,
+    "anchor": 0.0
+  }
+}

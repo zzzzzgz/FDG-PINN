@@ -1,0 +1,22 @@
+{
+  "equation": "fdg_helmholtz2d_mixedfreq_eq",
+  "seed": 5555,
+  "method": "famo",
+  "adam_budget": 2000,
+  "lbfgs_budget": 1000,
+  "global_l2": 0.010520117450477595,
+  "time_avg_l2": 0.010520117450477595,
+  "train_l2": 0.009626534213753628,
+  "training_time": 591.2977616786957,
+  "final_pde_loss": 1.1900733339331438e-06,
+  "final_ic_loss": 0.0,
+  "final_bc_loss": 5.9505846456071544e-08,
+  "lbfgs_closure_calls": 676,
+  "lbfgs_error": null,
+  "final_weights": {
+    "pde": 0.5871380867279986,
+    "ic": 0.0,
+    "bc": 0.4128619132720013,
+    "anchor": 0.0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "equation": "fdg_burgers_mixed1d_eq",
+  "seed": 3333,
+  "method": "gradnorm",
+  "adam_budget": 2000,
+  "lbfgs_budget": 1000,
+  "global_l2": 0.00043818386058731585,
+  "time_avg_l2": 0.0004256255046210778,
+  "train_l2": 0.00048128713120606647,
+  "training_time": 2606.756113767624,
+  "final_pde_loss": 4.862544296594921e-06,
+  "final_ic_loss": 1.7244145867619122e-07,
+  "final_bc_loss": 4.7367909656314015e-08,
+  "lbfgs_closure_calls": 1007,
+  "lbfgs_error": null,
+  "final_weights": {
+    "pde": 0.8050638538514853,
+    "ic": 0.840021319749349,
+    "bc": 1.3549148263991655,
+    "anchor": 0.0
+  }
+}

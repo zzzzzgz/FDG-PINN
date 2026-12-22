@@ -1,0 +1,14 @@
+{
+  "equation": "fdg_burgers_front1d_focused_eq",
+  "group": "A",
+  "seed": 1111,
+  "frequencies": [
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "global_l2": 0.0021903305384998384,
+  "discrete_l2": 0.002285608131481394,
+  "seconds": 531.5857493877411
+}

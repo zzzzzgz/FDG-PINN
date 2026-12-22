@@ -1,0 +1,14 @@
+{
+  "equation": "fdg_reaction_diffusion_mixed1d_eq",
+  "group": "D",
+  "seed": 5555,
+  "frequencies": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "global_l2": 0.00034291433788425133,
+  "discrete_l2": 0.0003319912280910036,
+  "seconds": 433.1475224494934
+}

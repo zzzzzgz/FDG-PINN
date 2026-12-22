@@ -1,0 +1,14 @@
+{
+  "equation": "fdg_helmholtz2d_mixedfreq_eq",
+  "group": "C",
+  "seed": 2222,
+  "frequencies": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "global_l2": 0.11264191526872727,
+  "discrete_l2": 0.11264191526872727,
+  "seconds": 608.7803475856781
+}
